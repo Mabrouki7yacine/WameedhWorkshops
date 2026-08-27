@@ -1,0 +1,18 @@
+you have to install the arduino ide a link is sent with this email
+install driver for the arduino board
+finally open the arduino ide and install the following libraries :
+Click Sketch → Include Library → Manage Libraries…
+In the new Library Manager window:
+Search Servo
+Install Servo (usually already installed!)
+
+Search Adafruit SSD1306
+Install Adafruit SSD1306
+
+Search Adafruit GFX
+Install Adafruit GFX Library (required for the screen)
+
+Search DHT sensor library
+Install: DHT sensor library by Adafruit
+
+(It may also ask to install Adafruit Unified Sensor → click Install)
